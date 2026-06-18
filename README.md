@@ -51,3 +51,7 @@ I know right?
 ## Contributing
 
 You don't.
+
+## Support
+
+If you need help with no code, you're already doing it right.
